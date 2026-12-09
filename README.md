@@ -4,7 +4,7 @@ Collects **daily flight prices for Indian domestic routes** from Google Flights 
 building the price-over-time history needed to predict the best day to book a flight.
 
 It is not a long-running server: it is a Python package (`python -m ingestion`) that runs once per day on a schedule
-(GitHub Actions) and on demand (manual trigger).
+(GitHub Actions) and on demand (manual trigger). 
 
 ---
 
